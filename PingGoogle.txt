@@ -1,0 +1,11 @@
+
+Pinging google.com [2404:6800:4003:c0f::8a] with 32 bytes of data:
+Reply from 2404:6800:4003:c0f::8a: time=77ms 
+Reply from 2404:6800:4003:c0f::8a: time=96ms 
+Reply from 2404:6800:4003:c0f::8a: time=66ms 
+Reply from 2404:6800:4003:c0f::8a: time=158ms 
+
+Ping statistics for 2404:6800:4003:c0f::8a:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 66ms, Maximum = 158ms, Average = 99ms

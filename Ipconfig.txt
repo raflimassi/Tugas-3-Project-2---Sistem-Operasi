@@ -1,0 +1,33 @@
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : DESKTOP-BKV8LAR
+   Primary Dns Suffix  . . . . . . . : 
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter Ethernet:
+
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Intel(R) PRO/1000 MT Desktop Adapter
+   Physical Address. . . . . . . . . : 08-00-27-A2-A2-A6
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   IPv6 Address. . . . . . . . . . . : 2404:c0:4952:54b1:e72d:29b9:85e6:8f6d(Preferred) 
+   Temporary IPv6 Address. . . . . . : 2404:c0:4952:54b1:2409:e7f0:60c5:8192(Preferred) 
+   Link-local IPv6 Address . . . . . : fe80::83af:137:5d06:6f1%4(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 172.20.10.7(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.255.240
+   Lease Obtained. . . . . . . . . . : Thursday, November 27, 2025 5:42:32 PM
+   Lease Expires . . . . . . . . . . : Thursday, November 27, 2025 6:42:32 PM
+   Default Gateway . . . . . . . . . : fe80::1%4
+                                       fe80::1ce2:9ff:fec7:7b64%4
+                                       172.20.10.1
+   DHCP Server . . . . . . . . . . . : 172.20.10.1
+   DHCPv6 IAID . . . . . . . . . . . : 50855975
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-30-B8-8C-C1-08-00-27-A2-A2-A6
+   DNS Servers . . . . . . . . . . . : fe80::1ce2:9ff:fec7:7b64%4
+                                       172.20.10.1
+                                       fe80::1ce2:9ff:fec7:7b64%4
+   NetBIOS over Tcpip. . . . . . . . : Enabled

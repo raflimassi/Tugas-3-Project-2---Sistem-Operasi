@@ -1,0 +1,32 @@
+
+Tracing route to google.com [2404:6800:4003:c0f::8a]
+over a maximum of 30 hops:
+
+  1    45 ms     7 ms    65 ms  2404:c0:4952:54b1:6440:ff02:8291:8d8f 
+  2   145 ms   236 ms   171 ms  fd00:aa:bb:111::1c 
+  3    44 ms    63 ms    27 ms  fd00:aa:bb:10::3 
+  4    68 ms    73 ms    46 ms  fd00:aa:bb:18::2a 
+  5    82 ms    89 ms    61 ms  fd00:aa:bb:18::1d 
+  6    65 ms    86 ms    32 ms  2001:4488:700:1::1 
+  7     *        *        *     Request timed out.
+  8     *        *        *     Request timed out.
+  9   117 ms   115 ms   214 ms  2001:df0:2400:180::1 
+ 10     *        *        *     Request timed out.
+ 11   326 ms     *        *     2404:6800:8341:80::1 
+ 12   252 ms  1042 ms   158 ms  2001:4860:0:1::45a 
+ 13   235 ms   169 ms   570 ms  2001:4860:0:1::560c 
+ 14   227 ms   185 ms   161 ms  2001:4860::c:4003:1caf 
+ 15     *     1161 ms   877 ms  2001:4860:0:1::534a 
+ 16     *      337 ms   550 ms  2001:4860:0:1::534b 
+ 17     *        *        *     Request timed out.
+ 18     *        *        *     Request timed out.
+ 19     *        *        *     Request timed out.
+ 20     *        *        *     Request timed out.
+ 21     *        *        *     Request timed out.
+ 22     *        *        *     Request timed out.
+ 23     *        *        *     Request timed out.
+ 24     *        *        *     Request timed out.
+ 25     *        *        *     Request timed out.
+ 26   321 ms   107 ms   191 ms  sd-in-f138.1e100.net [2404:6800:4003:c0f::8a] 
+
+Trace complete.
